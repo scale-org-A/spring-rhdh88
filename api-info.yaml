@@ -1,0 +1,15 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: API
+metadata:
+  name: spring-rhdh88-api
+  description: Weather REST API exposed by Spring Boot backend
+  tags:
+    - rest
+    - openapi
+    - weather
+spec:
+  type: openapi
+  lifecycle: experimental
+  owner: ysoni-redhat
+  definition: ./openapi.json
